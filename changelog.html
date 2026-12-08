@@ -160,6 +160,102 @@
 
     <div class="release">
         <div class="release-header">
+            <span class="version">Version 1.6.0</span>
+            <span class="date">December 2026</span>
+        </div>
+
+        <div class="section">
+            <div class="section-title">New</div>
+            <ul>
+                <li>Spending forecast — Masarify now estimates what you will spend, from your own records only. It learns how you spend in each category (regular, often with varying amounts, now and then, following a pattern) and forecasts each one its own way. Nothing leaves your phone</li>
+                <li>Forecast on the dashboard — a card for this month or a coming month shows the expected total, the range it should fall in, how sure the estimate is, a chart of the month so far and ahead, and the largest categories</li>
+                <li>Forecast in the Genie — ask about the total, every category or only the categories you pick, for this month, next month, the next 7 or 30 days, the next 3 months or your own dates. The answer lists payments coming up and can explain how it was estimated</li>
+                <li>Each currency is forecast on its own, and with too little history the app says so instead of guessing</li>
+                <li>The Genie is now a conversation — it first asks what you want to look at: the past, right now, the future, a comparison, or a surprise. Your choices stay in the thread, and tapping one goes back to that question</li>
+                <li>Right now — a short path for today, the last 7 days or this month so far, for all categories or the ones you pick</li>
+                <li>Surprise me — the Genie tells you something it found in your records, such as the category that grew most or the weekday you spend most on</li>
+                <li>Compare with the future — set this month as it is expected to end against last month, or next month's forecast against this month</li>
+                <li>Pick the categories — the past questions and comparisons can be about the categories you choose, as the forecast and "Right now" can</li>
+                <li>Sums in the amount field — type "120+35.5" (plus, minus, multiply, divide) and the total is worked out; the sum you typed is kept and shown again when you edit the transaction</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Improved</div>
+            <ul>
+                <li>The Genie's choices are a list inside its message instead of separate buttons, and after an answer it offers what to do next the same way</li>
+                <li>Questions you answered earlier in a visit stay above the next one, with their answers</li>
+                <li>An answer split by category can be narrowed to the categories you choose</li>
+                <li>The Genie's history now also keeps your forecasts and comparisons, so any of them can be asked again</li>
+                <li>A Start Over checkpoint, opened in the transactions list, shows each account's balance before and after (for checkpoints made from this version on)</li>
+                <li>Currency symbols read correctly inside Arabic text in the Genie</li>
+                <li>The Genie's Forward arrow is gone; Back still takes your last choice back</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="release">
+        <div class="release-header">
+            <span class="version">Version 1.5.0</span>
+            <span class="date">November 2026</span>
+        </div>
+
+        <div class="section">
+            <div class="section-title">New</div>
+            <ul>
+                <li>Ask the Genie — a new tab that answers questions about your money from your own records. Pick a topic, answer a few follow-ups (highest or lowest, period, currency, category) and see the answer with its runners-up. Nothing leaves your phone</li>
+                <li>Genie period comparisons — compare one kind of spending across two periods, such as this month so far against the same days last month, ranked by the biggest change</li>
+                <li>Genie answers open the transactions behind them, and recent questions are kept so you can ask again</li>
+                <li>Suggestions from history — typing a transaction name suggests accounts and categories from similar past transactions</li>
+                <li>Several categories per transaction — income and expense transactions, including SMS-detected ones, can carry more than one category</li>
+                <li>Hide balances — one privacy toggle hides balances and totals across the app, blurring the amounts instead of masking them</li>
+                <li>"Or" search — type "food or coffee" (or use "|") in transaction filters and in the Genie to match either word</li>
+                <li>Backup restore has an Append mode that adds missing data from a backup and keeps your existing records</li>
+                <li>Attachments can be zoomed, dragged and rotated, and time fields use the system time picker</li>
+                <li>Tapping a reminder or push notification now opens the app</li>
+                <li>Android: sidebar navigation on wide screens, and the list and its detail sit side by side on tablets</li>
+                <li>iPhone: Face ID / Touch ID for the app lock, a Shortcuts automation that passes bank SMS to Masarify, and "Add as bank sender" from the share sheet</li>
+                <li>Web: a brief splash screen, and every screen has its own readable address (for example /accounts/5/edit)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Improved</div>
+            <ul>
+                <li>Every page redesigned on the new shared UI library: dashboard, transactions, accounts, categories, currencies, reports, reminders, linked apps, More, sign-in, onboarding, paywall and SMS settings</li>
+                <li>Pill-shaped buttons, and teal text that is easier to read in dark mode</li>
+                <li>Amounts that do not fit shorten to scientific notation; tap one to see the full number</li>
+                <li>Category icons are coloured again, and the original Masarify icons are back</li>
+                <li>Pages stay above the keyboard, so the field you are typing in and the buttons below it stay visible</li>
+                <li>Faster tab switching on Android: the slowest frame on the Transactions tab dropped from about 330 ms to about 70 ms in testing</li>
+                <li>Transactions page scrolls as one, and on wide windows the list and the open transaction sit side by side</li>
+                <li>SMS review: defaults come from your history, "Accept all" names transactions by merchant, and "Accept All as Ghost" is clearer</li>
+                <li>Reports: period chips scroll sideways, and negative totals in Arabic read correctly</li>
+                <li>Dates follow the app's language, with whole Arabic month names</li>
+                <li>Web data is saved in the browser; data from the earlier web version is brought over once, automatically</li>
+                <li>iPhone: the tab bar sits over the page with no glass background, and back swipe works within each tab</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Fixed</div>
+            <ul>
+                <li>Balances and amounts of 10 million or more showed an exponent or lost digits (dashboard, accounts, transactions, Fix Balance, SMS auto-add)</li>
+                <li>Transfers from an account to itself are now blocked</li>
+                <li>Deleting a transaction also removes its category links</li>
+                <li>Transactions no longer repeat in lists when they have several categories or attachments; period totals cover the whole filter</li>
+                <li>Double taps no longer save twice (currencies, SMS accept-all, Save &amp; Next, and other dialogs)</li>
+                <li>Restores are all-or-nothing: a damaged or incomplete backup changes nothing. On Android a damaged database is kept aside instead of deleted</li>
+                <li>iPhone: a restore no longer clears existing data before the backup is read, and reminders use the app's language</li>
+                <li>Fix Balance closes when its account is deleted</li>
+                <li>Five later currency stocks show their proper names</li>
+                <li>Sign-in email links open correctly on a first visit</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="release">
+        <div class="release-header">
             <span class="version">Version 1.4.1</span>
             <span class="date">October 2026</span>
         </div>
